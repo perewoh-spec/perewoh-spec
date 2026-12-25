@@ -37,6 +37,9 @@ Harmony Health Hub, CourseConnect and SchoolHub each have a **Try the demo** but
 - **gha-refactor** · graduate team of 3: a Node.js CLI that uses the Gemini API to detect and fix five GitHub Actions workflow smells across 60 repositories. I hand-labeled the C++ slice as ground truth, and detection matched those labels on 101 of 104 checks.
 - **IoT intrusion detection** · graduate project: a Python pipeline over 149,935 network traffic records from 25 IoT devices. Random Forest F1 fell from 0.97 to 0.83 on devices the model had never seen, which is the problem my research works on.
 - **Baypoint Homes** · client: co-built a 10-module real estate operations platform (staff app, client site and shared backend) with staff roles and QR-verified documents.
+- **Smoky Visuals** · client: a photography portfolio and admin dashboard (React, Tailwind CSS, Supabase) with full content control, automatic WebP compression, real-time sync and WhatsApp booking.
+- **Woharon Digital Agency** · [woharon.com](https://www.woharon.com): the website for my agency, built with React and TypeScript.
+- **Personal trading tools**: a multi-timeframe trend-alignment bot, a DEX reversal scanner using the Dexscreener API, and TradingView indicators written in Pine Script v6.
 
 ### Tech I use
 
